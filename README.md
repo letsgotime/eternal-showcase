@@ -4,7 +4,7 @@
 
 Paddock20 built a client portal and custom software development example for a restomod builder: a showroom, an owner portal and a shop floor system that run on one set of records.
 
-<p align="center"><img src="assets/badges/nextjs.svg" alt="Next.js" height="28"> <img src="assets/badges/react.svg" alt="React" height="28"> <img src="assets/badges/typescript.svg" alt="TypeScript" height="28"> <img src="assets/badges/postgres.svg" alt="Postgres" height="28"> <img src="assets/badges/drizzle.svg" alt="Drizzle" height="28"> <img src="assets/badges/maplibre.svg" alt="MapLibre" height="28"></p>
+<p align="center"><img src="assets/badges/nextjs.svg" alt="Next.js" height="32"> <img src="assets/badges/react.svg" alt="React" height="32"> <img src="assets/badges/typescript.svg" alt="TypeScript" height="32"> <img src="assets/badges/postgres.svg" alt="Postgres" height="32"> <img src="assets/badges/drizzle.svg" alt="Drizzle" height="32"> <img src="assets/badges/maplibre.svg" alt="MapLibre" height="32"></p>
 
 <h3><img src="assets/head-before-now.png" alt="Before and now" width="100%"></h3>
 
