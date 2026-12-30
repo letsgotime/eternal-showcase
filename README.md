@@ -2,7 +2,7 @@
 
 <h3 align="center">Showroom, owner portal and shop floor for a restomod builder.</h3>
 
-Paddock20 built a client portal and custom software development example for a restomod builder: a showroom, an owner portal and a shop floor system that run on one set of records.
+A website with a client portal for a restomod builder: Paddock20 built the showroom, the owner portal and the shop floor system on one set of records.
 
 <p align="center"><img src="assets/badges/nextjs.svg" alt="Next.js" height="32"> <img src="assets/badges/react.svg" alt="React" height="32"> <img src="assets/badges/typescript.svg" alt="TypeScript" height="32"> <img src="assets/badges/postgres.svg" alt="Postgres" height="32"> <img src="assets/badges/drizzle.svg" alt="Drizzle" height="32"> <img src="assets/badges/maplibre.svg" alt="MapLibre" height="32"></p>
 
@@ -101,7 +101,7 @@ A page is a screen you can open, an API route is one job the app does behind it,
 
 <p align="center"><img src="assets/built-with.png" alt="Built with: Next.js, React, TypeScript, Postgres, Drizzle, MapLibre, Payments, E-signature, Email and text notifications, Progressive web app" width="100%"></p>
 
-Want something like this built? Book a Fit Call for $249 at [paddock20.com/discovery](https://paddock20.com/discovery), or email [hello@paddock20.com](mailto:hello@paddock20.com).
+Want something like this built? Book a Fit Call for $249 at [paddock20.com/discovery](https://paddock20.com/discovery), or email [hello@paddock20.com](mailto:hello@paddock20.com). See [website development services](https://paddock20.com/website-development).
 
 ---
 
